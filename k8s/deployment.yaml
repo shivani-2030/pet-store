@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: pet-store
-          image: shivani2030/petstore:3bf36503c6cea655e3b39c06fe22d42056f2c98c
+          image: shivani2030/petstore:6d331bccf4dd52a2263677ac87d88eb73071f519
           imagePullPolicy: Always
           ports:
             - name: http
