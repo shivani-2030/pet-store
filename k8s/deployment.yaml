@@ -5,7 +5,7 @@ metadata:
   name: pet-store
   namespace: pet-store
 spec:
-  replicas: 8 8 8 8 8 8 8 8 
+  replicas: 8  
 
   selector:
     matchLabels:
