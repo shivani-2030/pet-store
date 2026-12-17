@@ -1,0 +1,28 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pet-store
+  namespace: pet-store
+spec:
+  replicas: 5
+
+  selector:
+    matchLabels:
+      app: pet-store
+
+  template:
+    metadata:
+      labels:
+        app: pet-store
+
+    spec:
+      containers:
+        - name: pet-store
+          image: mayuri2025/petstore:21a9466197f9d0f277d6b08c0d38c4888fb9ea2b
+          imagePullPolicy: Always
+          ports:
+            - name: http
+              containerPort: 80
+              protocol: TCP
+
